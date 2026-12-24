@@ -11,14 +11,14 @@
    </rect>
   </property>
   <property name="windowTitle">
-   <string>Widget</string>
+   <string>橙火串口调试助手</string>
   </property>
   <property name="styleSheet">
    <string notr="true">*
 {
 	background-color: rgb(66, 66, 66);
 }
-QPushbutton
+QPushButton
 {
 	border:2px groove gray;border-radius:10px;padding:2px 4px
 }
@@ -126,13 +126,13 @@ QTableView QTableCornerButton::section {
            <property name="minimumSize">
             <size>
              <width>201</width>
-             <height>261</height>
+             <height>291</height>
             </size>
            </property>
            <property name="maximumSize">
             <size>
              <width>201</width>
-             <height>261</height>
+             <height>291</height>
             </size>
            </property>
            <property name="styleSheet">
@@ -454,6 +454,27 @@ QTableView QTableCornerButton::section {
                 </property>
                 <property name="text">
                  <string>打开串口</string>
+                </property>
+               </widget>
+              </item>
+              <item row="6" column="0" colspan="2">
+               <widget class="QPushButton" name="pushButton_refresh">
+                <property name="minimumSize">
+                 <size>
+                  <width>110</width>
+                  <height>0</height>
+                 </size>
+                </property>
+                <property name="font">
+                 <font>
+                  <pointsize>9</pointsize>
+                 </font>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">color: rgb(255, 255, 255);</string>
+                </property>
+                <property name="text">
+                 <string>刷新端口</string>
                 </property>
                </widget>
               </item>
@@ -785,23 +806,7 @@ QTableView QTableCornerButton::section {
          </property>
         </widget>
        </item>
-       <item row="1" column="1">
-        <spacer name="verticalSpacer_7">
-         <property name="orientation">
-          <enum>Qt::Vertical</enum>
-         </property>
-         <property name="sizeHint" stdset="0">
-          <size>
-           <width>20</width>
-           <height>40</height>
-          </size>
-         </property>
-        </spacer>
-       </item>
       </layout>
-      <zorder>textEdit_2</zorder>
-      <zorder>textEdit</zorder>
-      <zorder>verticalSpacer_7</zorder>
      </widget>
     </widget>
    </item>

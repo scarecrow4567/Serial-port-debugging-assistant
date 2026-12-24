@@ -1,0 +1,13 @@
+# Qt Creator / qmake 构建产物（不应提交到仓库）
+build/
+.qtcreator/
+*.o
+*.exe
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+*.dll
+Makefile
+Makefile.Debug
+Makefile.Release
+.qmake.stash
