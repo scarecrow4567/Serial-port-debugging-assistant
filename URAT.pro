@@ -4,7 +4,7 @@
 # ============================================================
 
 QT += core gui serialport charts
-# core/gui：Qt 基础模块；serialport：串口通信模块；charts：实时波形模块（新增）
+# core/gui：Qt 基础模块；serialport：串口通信模块；charts：实时波形模块
 
 greaterThan(QT_MAJOR_VERSION, 4): QT += widgets
 # Qt5/Qt6 中窗口控件独立为 widgets 模块，需显式引入
@@ -26,7 +26,7 @@ SOURCES += \
     widget.cpp \
     serialportmanager.cpp \
     waveformwidget.cpp
-# 源文件：入口 / 界面层 / 串口设备层（重构新增）/ 实时波形（亮点新增）
+# 源文件：入口 / 界面层 / 串口设备层 / 实时波形
 
 HEADERS += \
     widget.h \
@@ -38,8 +38,16 @@ FORMS += \
     widget.ui
 # Qt Designer 界面文件
 
+RESOURCES += \
+    resources.qrc
+# 资源文件：把 1.ico 编译进可执行文件，运行时用 ":/1.ico" 取窗口图标
+
 RC_ICONS = 1.ico
-# Windows 可执行文件图标
+# Windows 可执行文件图标（与上面的 qrc 是两回事：一个给 exe，一个给运行时窗口）
+
+# 自动化自测工程（独立工程，不参与主程序构建）：
+#   cd tests && qmake tests.pro && mingw32-make && ./urat_selftest
+# 详见 README 的“自动化测试”一节。
 
 # Default rules for deployment.
 qnx: target.path = /tmp/$${TARGET}/bin

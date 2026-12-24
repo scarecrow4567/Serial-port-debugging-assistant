@@ -1,5 +1,7 @@
 # Qt Creator / qmake 构建产物（不应提交到仓库）
 build/
+debug/
+release/
 .qtcreator/
 *.o
 *.exe
@@ -11,3 +13,4 @@ Makefile
 Makefile.Debug
 Makefile.Release
 .qmake.stash
+*.pro.user
